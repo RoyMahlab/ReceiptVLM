@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Old pip venv (replaced by uv's .venv)
+reciept_venv/
+
+# Outputs and caches
+ocr_results/
+.cache/
