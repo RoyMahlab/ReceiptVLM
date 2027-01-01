@@ -1,13 +1,22 @@
 [project]
 name = "recieptsvlm"
 version = "0.1.0"
-description = "Add your description here"
+description = "Hebrew receipt reader and grocery price comparison, on Israel's price-transparency data"
 readme = "README.md"
 requires-python = ">=3.12"
+# Grocery-compare server (server/) and the barcode lookup: `uv sync`
 dependencies = [
+    "fastapi>=0.115",
+    "httpx>=0.29.0",
+    "israeli-prices>=0.3.1",
+    "uvicorn[standard]>=0.30",
+]
+
+[dependency-groups]
+# Receipt OCR (compare_ocr.py): `uv sync --group ocr`. Several GB (torch, Qwen3-VL).
+ocr = [
     "accelerate>=1.10",
     "huggingface-hub>=0.36.2",
-    "israeli-prices>=0.3.1",
     "numpy>=2.6.0",
     "paddleocr-hebrew>=0.1.2",
     "pdf2image>=1.17",

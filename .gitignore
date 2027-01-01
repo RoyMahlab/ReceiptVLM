@@ -15,3 +15,6 @@ reciept_venv/
 # Outputs and caches
 ocr_results/
 .cache/
+
+# Price database built by server/ingest.py
+.data/

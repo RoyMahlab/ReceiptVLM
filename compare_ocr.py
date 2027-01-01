@@ -17,7 +17,7 @@ Backends:
               way to get those fields.
 
 Setup (once):
-  uv sync          # dependencies are in pyproject.toml; run scripts with `uv run`
+  uv sync --group ocr   # dependencies are in pyproject.toml; run scripts with `uv run`
 
 Usage:
   uv run compare_ocr.py receipt.pdf receipt_short.pdf
